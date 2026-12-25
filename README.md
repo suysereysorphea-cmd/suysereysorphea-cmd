@@ -8,7 +8,7 @@
 * How to use APA and IEEE citations correctly
 * How to write effective AI prompts
 * How to use AI responsibly and ethically
-## Tools I use
+## Tools I used
 * Perplexity AI: Research and information searching.
 * NotebookLM: Organizing and understanding information.
 * Semantic Scholar: Finding academic 
