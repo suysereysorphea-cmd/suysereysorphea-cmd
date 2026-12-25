@@ -1,4 +1,19 @@
-## Hi there 👋
+## My Digital Liter &AI
+##About me
+I am Sorphea, a first-year ICT student at CADT,study Computer Science and Software Engineering.
+##What I learned
+* How to search for and evaluate reliable information.
+* How to verify AI output and identify misinformation.
+* How to use APA and IEEE citations correctly.
+* How to write effective AI prompts.
+* How to use AI responsibly and ethically.
+##Tools I use
+* Perplexity AI: Research and information searching.
+* NotebookLM: Organizing and understanding information.
+* Semantic Scholar: Finding academic 
+* Zotero: Saving and citing sources.
+##Contect
+A professional link only
 
 <!--
 **suysereysorphea-cmd/suysereysorphea-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
